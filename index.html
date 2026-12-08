@@ -130,8 +130,100 @@
 html {
   font-size: 75%;
    }
+
     
-  </style>
+/* =================================
+   AUTOMATIC DEVICE DARK MODE
+================================= */
+
+@media (prefers-color-scheme: dark) {
+
+  :root {
+    color-scheme: dark;
+
+    --text: #e8edf7;
+    --muted: #a5afc2;
+    --bg: #121722;
+    --card: #1c2534;
+    --ring: 0 0 0 3px rgba(91,124,250,.45);
+  }
+
+  html,
+  body {
+    background: var(--bg);
+    color: var(--text);
+  }
+
+  header {
+    background: rgba(18,23,34,.92);
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+
+  .btn {
+    background: #252e3e;
+    color: var(--text);
+    border-color: rgba(255,255,255,.12);
+  }
+
+  .btn.ghost {
+    background: transparent;
+  }
+
+  .card {
+    background: var(--card);
+    border-color: rgba(255,255,255,.08);
+  }
+
+  .screen {
+    background: #1c2534;
+    border-color: rgba(255,255,255,.1);
+  }
+
+  .screen .chrome {
+    background: linear-gradient(180deg,#283347,#202a3b);
+    border-bottom-color: rgba(255,255,255,.08);
+  }
+
+  .url {
+    background: #121722;
+    color: #c3ccda;
+    border-color: rgba(255,255,255,.12);
+  }
+
+  blockquote {
+    background: #202c3d;
+    color: var(--text);
+  }
+
+  details {
+    background: var(--card);
+    border-color: rgba(255,255,255,.1);
+  }
+
+  #bookmark-bar {
+    background: #1c2534;
+  }
+
+  #bookmark-bar button {
+    background: #BB86FC;
+    color: #121212;
+  }
+
+  footer {
+    border-top-color: rgba(255,255,255,.1);
+  }
+
+  .hero {
+    background-color: #252e3e;
+  }
+
+  .hero-dg {
+    background-color: #111;
+  }
+}
+
+</style>
+  
 </head>
 <body>
 
